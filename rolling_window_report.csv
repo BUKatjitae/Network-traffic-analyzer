@@ -1,0 +1,32 @@
+window,src_ip,metric,value,baseline_mean,z_score,flag_type,first_flagged,last_flagged,windows_flagged
+2026-06-10 09:07:00,192.168.1.10,total_bytes,4609,2014.2,9.48,rolling_outlier,,,
+2026-06-10 09:49:00,192.168.1.10,total_bytes,9541,2676.8,3.33,rolling_outlier,,,
+2026-06-10 09:58:00,192.168.1.10,total_bytes,6304,2383.8,3.15,rolling_outlier,,,
+2026-06-10 09:30:00,192.168.1.11,unique_ports,5,3.0,3.16,rolling_outlier,,,
+2026-06-10 09:30:00,192.168.1.11,total_bytes,9521,2615.6,7.57,rolling_outlier,,,
+2026-06-10 09:40:00,192.168.1.11,total_bytes,4797,2144.2,3.07,rolling_outlier,,,
+2026-06-10 09:08:00,192.168.1.12,total_bytes,3990,2155.8,5.6,rolling_outlier,,,
+2026-06-10 09:58:00,192.168.1.13,total_bytes,6609,2720.0,4.82,rolling_outlier,,,
+2026-06-10 09:12:00,192.168.1.15,total_bytes,4309,2539.4,8.17,rolling_outlier,,,
+2026-06-10 09:34:00,192.168.1.16,total_bytes,4553,2085.0,3.21,rolling_outlier,,,
+2026-06-10 09:41:00,192.168.1.16,total_bytes,7496,2404.8,4.64,rolling_outlier,,,
+2026-06-10 09:45:00,192.168.1.20,total_bytes,942356,2851.6,948.02,rolling_outlier,,,
+2026-06-10 09:32:00,192.168.1.21,total_bytes,3201,2107.0,6.44,rolling_outlier,,,
+2026-06-10 09:36:00,192.168.1.21,total_bytes,6598,2438.2,9.85,rolling_outlier,,,
+2026-06-10 09:20:00,192.168.1.22,total_bytes,7003,2753.4,4.58,rolling_outlier,,,
+2026-06-10 09:58:00,192.168.1.23,total_bytes,4568,2234.0,3.28,rolling_outlier,,,
+2026-06-10 09:16:00,192.168.1.24,packet_count,11,7.6,3.33,rolling_outlier,,,
+2026-06-10 09:33:00,192.168.1.24,packet_count,15,12.4,5.31,rolling_outlier,,,
+2026-06-10 09:38:00,192.168.1.24,packet_count,18,14.4,3.53,rolling_outlier,,,
+2026-06-10 09:44:00,192.168.1.24,packet_count,18,14.4,4.5,rolling_outlier,,,
+2026-06-10 09:59:00,192.168.1.24,packet_count,24,18.8,4.46,rolling_outlier,,,
+2026-06-10 09:16:00,192.168.1.24,total_bytes,6528,3586.8,4.84,rolling_outlier,,,
+2026-06-10 09:30:00,192.168.1.24,total_bytes,8718,7417.4,3.48,rolling_outlier,,,
+2026-06-10 09:33:00,192.168.1.24,total_bytes,10351,7893.4,4.57,rolling_outlier,,,
+2026-06-10 09:44:00,192.168.1.24,total_bytes,16276,11483.2,6.27,rolling_outlier,,,
+2026-06-10 09:52:00,192.168.1.24,total_bytes,22503,16867.6,4.61,rolling_outlier,,,
+2026-06-10 09:59:00,192.168.1.24,total_bytes,22889,18944.2,7.29,rolling_outlier,,,
+2026-06-10 09:58:00,192.168.1.13,total_bytes,6609,1028.0,,gradual_buildup,2026-06-10 09:58:00,2026-06-10 09:58:00,1.0
+2026-06-10 09:59:00,192.168.1.16,total_bytes,5115,1318.0,,gradual_buildup,2026-06-10 09:59:00,2026-06-10 09:59:00,1.0
+2026-06-10 09:16:00,192.168.1.24,packet_count,21,3.67,,gradual_buildup,2026-06-10 09:16:00,2026-06-10 09:54:00,9.0
+2026-06-10 09:16:00,192.168.1.24,total_bytes,18731,1276.33,,gradual_buildup,2026-06-10 09:16:00,2026-06-10 09:56:00,31.0
